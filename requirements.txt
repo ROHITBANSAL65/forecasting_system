@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+xgboost
+statsmodels
+prophet
+tensorflow
+fastapi
+uvicorn
+python-dotenv
+mlflow
+joblib
+openpyxl
+matplotlib
+plotly
+holidays
+pydantic
